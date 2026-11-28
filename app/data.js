@@ -150,8 +150,8 @@ export const deals = [
     "was": 1199.99,
     "url": "https://www.target.com/s?searchTerm=Samsung+55-inch+The+Frame+TV",
     "checked": "2026-11-28T05:00:00Z",
-    "source": "FlashDealFeed Target Black Friday deals, prices checked 2026-11-25",
-    "verdict": "Strong price — $300 off. Price read on 2026-11-25, so re-check it at Target before a long drive."
+    "source": "FlashDealFeed Target Black Friday deals; price re-confirmed in the same roundup's live list on 2026-11-28",
+    "verdict": "Strong price — $300 off. Re-confirmed today, but Target prices move during Black Friday week, so check Target.com before a long drive."
   },
   {
     "id": "apple-watch-series-12",
